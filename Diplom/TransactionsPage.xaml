@@ -1,0 +1,110 @@
+﻿<Page x:Class="Diplom.TransactionsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="TransactionsPage">
+
+    <Grid Background="{DynamicResource WindowBackground}" Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{DynamicResource CardBackground}" CornerRadius="10" Padding="15" Margin="0,0,0,20">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="10" Color="Black" Opacity="0.05" ShadowDepth="2"/>
+            </Border.Effect>
+            <StackPanel>
+                <TextBlock Text="Фильтры операций" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource PrimaryText}" Margin="0,0,0,15"/>
+
+                <WrapPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <StackPanel Orientation="Horizontal" Margin="0,0,20,10">
+                        <TextBlock Text="С:" Foreground="{DynamicResource SecondaryText}" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                        <DatePicker x:Name="dpStartDate" Width="110"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,20,10">
+                        <TextBlock Text="По:" Foreground="{DynamicResource SecondaryText}" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                        <DatePicker x:Name="dpEndDate" Width="110"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,20,10">
+                        <TextBlock Text="Категория:" Foreground="{DynamicResource SecondaryText}" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                        <ComboBox x:Name="cmbCategoryFilter" Width="140" DisplayMemberPath="CategoryName" SelectedValuePath="CategoryId"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button Content="ПРИМЕНИТЬ" Background="#3498DB" Foreground="White" FontWeight="Bold" BorderThickness="0" Padding="15,7" Margin="0,0,10,0" Cursor="Hand" Click="BtnApplyFilter_Click">
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="4"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+
+                        <Button Content="СБРОСИТЬ" Background="#95A5A6" Foreground="White" FontWeight="Bold" BorderThickness="0" Padding="15,7" Cursor="Hand" Click="BtnResetFilter_Click">
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="4"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+                </WrapPanel>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="1" Background="{DynamicResource CardBackground}" CornerRadius="10" Padding="15">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="10" Color="Black" Opacity="0.05" ShadowDepth="2"/>
+            </Border.Effect>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0" Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Text="История всех операций" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource PrimaryText}" VerticalAlignment="Center"/>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                        <Button Content="ЭКСПОРТ В EXCEL" Background="#27AE60" Foreground="White" FontWeight="Bold" BorderThickness="0" Padding="15,7" Margin="0,0,10,0" Cursor="Hand" Click="BtnExport_Click">
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="4"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                        <Button Content="УДАЛИТЬ ВЫБРАННУЮ" Background="#E74C3C" Foreground="White" FontWeight="Bold" BorderThickness="0" Padding="15,7" Cursor="Hand" Click="BtnDeleteTransaction_Click">
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="4"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+                </Grid>
+
+                <DataGrid x:Name="dgAllTransactions" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" 
+                          Background="{DynamicResource CardBackground}" Foreground="{DynamicResource PrimaryText}" RowBackground="{DynamicResource CardBackground}" 
+                          BorderThickness="0" HeadersVisibility="Column" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="{DynamicResource BorderColor}"
+                          RowHeight="35" ScrollViewer.HorizontalScrollBarVisibility="Auto">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID" Binding="{Binding TransactionId}" Visibility="Hidden"/>
+                        <DataGridTextColumn Header="Дата" Binding="{Binding Date}" Width="90"/>
+                        <DataGridTextColumn Header="Счет" Binding="{Binding Account}" Width="150"/>
+                        <DataGridTextColumn Header="Категория" Binding="{Binding Category}" Width="150"/>
+                        <DataGridTextColumn Header="Сумма" Binding="{Binding Amount}" Width="120"/>
+                        <DataGridTextColumn Header="Тип" Binding="{Binding Type}" Width="100"/>
+                        <DataGridTextColumn Header="Комментарий" Binding="{Binding Description}" Width="*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

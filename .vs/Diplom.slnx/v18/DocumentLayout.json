@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\addaccountwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\addaccountwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\addtransactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\addtransactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\editaccountwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\editaccountwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\diplom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\diplom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\usersadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\usersadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\transactionspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\transactionspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\editaccountwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\editaccountwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\categoriespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\categoriespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\addtransactionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\addtransactionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\addaccountwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\addaccountwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|c:\\users\\lazar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0434\u0438\u043F\u043B\u043E\u043C\\diplom\\diplom\\accountspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB7A5EE-98CC-4BD0-A687-FEBD0919598A}|Diplom\\Diplom.csproj|solutionrelative:diplom\\accountspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 304,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddAccountWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddAccountWindow.xaml",
+              "RelativeDocumentMoniker": "Diplom\\AddAccountWindow.xaml",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddAccountWindow.xaml",
+              "RelativeToolTip": "Diplom\\AddAccountWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T14:37:59.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddTransactionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddTransactionWindow.xaml",
+              "RelativeDocumentMoniker": "Diplom\\AddTransactionWindow.xaml",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddTransactionWindow.xaml",
+              "RelativeToolTip": "Diplom\\AddTransactionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T14:37:51.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditAccountWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\EditAccountWindow.xaml",
+              "RelativeDocumentMoniker": "Diplom\\EditAccountWindow.xaml",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\EditAccountWindow.xaml",
+              "RelativeToolTip": "Diplom\\EditAccountWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T14:37:42.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Diplom\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\LoginWindow.xaml",
+              "RelativeToolTip": "Diplom\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T14:37:37.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\RegistrationWindow.xaml",
+              "RelativeDocumentMoniker": "Diplom\\RegistrationWindow.xaml",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\RegistrationWindow.xaml",
+              "RelativeToolTip": "Diplom\\RegistrationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T14:37:28.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Diplom\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\MainWindow.xaml",
+              "RelativeToolTip": "Diplom\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T14:36:55.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\App.xaml",
+              "RelativeDocumentMoniker": "Diplom\\App.xaml",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\App.xaml",
+              "RelativeToolTip": "Diplom\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T14:34:53.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Diplom",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\Diplom.csproj",
+              "RelativeDocumentMoniker": "Diplom\\Diplom.csproj",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\Diplom.csproj",
+              "RelativeToolTip": "Diplom\\Diplom.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T14:33:32.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersAdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\UsersAdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\UsersAdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\UsersAdminPage.xaml.cs",
+              "RelativeToolTip": "Diplom\\UsersAdminPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wFwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:14:49.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TransactionsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\TransactionsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\TransactionsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\TransactionsPage.xaml.cs",
+              "RelativeToolTip": "Diplom\\TransactionsPage.xaml.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAqwOgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:14:33.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegistrationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\RegistrationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\RegistrationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\RegistrationWindow.xaml.cs",
+              "RelativeToolTip": "Diplom\\RegistrationWindow.xaml.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAA0wFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:14:16.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Diplom\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAYwEEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:14:04.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Diplom\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:13:48.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditAccountWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\EditAccountWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\EditAccountWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\EditAccountWindow.xaml.cs",
+              "RelativeToolTip": "Diplom\\EditAccountWindow.xaml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:13:37.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\DashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\DashboardPage.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\DashboardPage.xaml.cs",
+              "RelativeToolTip": "Diplom\\DashboardPage.xaml.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAkwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:13:17.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoriesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\CategoriesPage.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\CategoriesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\CategoriesPage.xaml.cs",
+              "RelativeToolTip": "Diplom\\CategoriesPage.xaml.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAswKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:12:55.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Diplom\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AssemblyInfo.cs",
+              "RelativeToolTip": "Diplom\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:12:49.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\App.xaml.cs",
+              "RelativeToolTip": "Diplom\\App.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:12:38.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddTransactionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddTransactionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\AddTransactionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddTransactionWindow.xaml.cs",
+              "RelativeToolTip": "Diplom\\AddTransactionWindow.xaml.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:12:25.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddAccountWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddAccountWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\AddAccountWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AddAccountWindow.xaml.cs",
+              "RelativeToolTip": "Diplom\\AddAccountWindow.xaml.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:12:13.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AccountsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AccountsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Diplom\\AccountsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\lazar\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0414\u0418\u041F\u041B\u041E\u041C\\Diplom\\Diplom\\AccountsPage.xaml.cs",
+              "RelativeToolTip": "Diplom\\AccountsPage.xaml.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAswHkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:11:49.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

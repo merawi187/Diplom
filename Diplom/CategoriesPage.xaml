@@ -1,0 +1,92 @@
+﻿<Page x:Class="Diplom.CategoriesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="CategoriesPage"
+      Loaded="Page_Loaded">
+
+    <Grid Background="{DynamicResource WindowBackground}" Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{DynamicResource CardBackground}" CornerRadius="10" Padding="15" Margin="0,0,0,20">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="10" Color="Black" Opacity="0.05" ShadowDepth="2"/>
+            </Border.Effect>
+
+            <StackPanel>
+                <TextBlock Text="Создать новую категорию" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource PrimaryText}" Margin="0,0,0,15"/>
+
+                <WrapPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <StackPanel Orientation="Horizontal" Margin="0,0,20,10">
+                        <TextBlock Text="Название:" Foreground="{DynamicResource SecondaryText}" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <TextBox x:Name="txtCategoryName" Width="200" Height="35" VerticalContentAlignment="Center"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,20,10">
+                        <TextBlock Text="Тип:" Foreground="{DynamicResource SecondaryText}" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <ComboBox x:Name="cmbCategoryType" Width="150" Height="35">
+                            <ComboBoxItem Content="Расход" IsSelected="True"/>
+                            <ComboBoxItem Content="Доход"/>
+                        </ComboBox>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button Content="+ ДОБАВИТЬ" Background="#27AE60" Foreground="White" FontWeight="Bold" BorderThickness="0" Padding="20,0" Height="35" Cursor="Hand" Click="BtnAddCategory_Click">
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="4"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+                </WrapPanel>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="1" Background="{DynamicResource CardBackground}" CornerRadius="10" Padding="15">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="10" Color="Black" Opacity="0.05" ShadowDepth="2"/>
+            </Border.Effect>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0" Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Text="Справочник категорий" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource PrimaryText}" VerticalAlignment="Center"/>
+
+                    <Button Grid.Column="1" Content="УДАЛИТЬ ВЫБРАННУЮ" Background="#E74C3C" Foreground="White" FontWeight="Bold" BorderThickness="0" Padding="15,7" Cursor="Hand" Click="BtnDeleteCategory_Click">
+                        <Button.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="4"/>
+                            </Style>
+                        </Button.Resources>
+                    </Button>
+                </Grid>
+
+                <DataGrid x:Name="dgCategories" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" 
+                          Background="{DynamicResource CardBackground}" Foreground="{DynamicResource PrimaryText}" RowBackground="{DynamicResource CardBackground}" 
+                          BorderThickness="0" HeadersVisibility="Column" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="{DynamicResource BorderColor}"
+                          RowHeight="35" ScrollViewer.HorizontalScrollBarVisibility="Auto">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID" Binding="{Binding CategoryId}" Visibility="Hidden"/>
+                        <DataGridCheckBoxColumn Header="Системная" Binding="{Binding IsSystem}" Visibility="Hidden"/>
+
+                        <DataGridTextColumn Header="Название категории" Binding="{Binding Name}" Width="*"/>
+                        <DataGridTextColumn Header="Тип (Доход/Расход)" Binding="{Binding TypeName}" Width="200"/>
+                        <DataGridTextColumn Header="Принадлежность" Binding="{Binding Ownership}" Width="150"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>
